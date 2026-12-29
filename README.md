@@ -4,7 +4,7 @@ A premium, interactive, and modern portfolio website featuring a dark/neon aesth
 
 
 ## 🚀 Live Demo
-Check out the live site here: [https://mr-captrox.github.io/portfolio2/](https://mr-captrox.github.io/portfolio2/)
+Check out the live site here: [https://mr-captrox.github.io/personal-website/](https://mr-captrox.github.io/personal-website/)
 
 ## ✨ Key Enhancements
 - **Aesthetic**: Premium Neon/Dark theme (`#0b111e` with `#ff0055` accents) for a modern look.
